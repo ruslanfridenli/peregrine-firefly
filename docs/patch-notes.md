@@ -48,3 +48,4 @@
 - patch 47 — peregrine firefly — neon runner
 - patch 48 — peregrine firefly — neon runner
 - patch 49 — peregrine firefly — neon runner
+- patch 54 — peregrine firefly — neon runner
