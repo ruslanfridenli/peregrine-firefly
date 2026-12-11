@@ -1,6 +1,6 @@
-# Peregrine Firefly — Neon Runner
+# peregrine firefly — neon runner
 
-A neon snake runner on a 28×28 grid at 10 ticks/s with wrap-around walls. Keyboard, touch and score persistence included.
+a neon snake runner on a 28×28 grid at 10 ticks/s with wrap-around walls. keyboard, touch and score persistence included.
 
 <div align="center">
 
@@ -8,13 +8,13 @@ A neon snake runner on a 28×28 grid at 10 ticks/s with wrap-around walls. Keybo
 ![stack](https://img.shields.io/badge/stack-html%2Fcss%2Fjs%20%2B%20typescript-orange)
 ![pages](https://img.shields.io/badge/github%20pages-live-brightgreen)
 
-**[Live Demo](https://ruslanfridenli.github.io/peregrine-firefly/)** · **[Deutsch ↓](#-deutsch)**
+**[live demo](https://ruslanfridenli.github.io/peregrine-firefly/)** · **[deutsch ↓](#-deutsch)**
 
 </div>
 
 ---
 
-## Screenshots
+## screenshots
 
 ![desktop-main.png](docs/screenshots/desktop-main.png)
 
@@ -22,16 +22,16 @@ A neon snake runner on a 28×28 grid at 10 ticks/s with wrap-around walls. Keybo
 
 ![mobile-main.png](docs/screenshots/mobile-main.png)
 
-## Features
+## features
 
 - 28×28 grid gameplay
-- Variable speed and wrap-around mode
+- variable speed and wrap-around mode
 - 0 obstacles for extra challenge
-- Keyboard (arrows/WASD) and touch swipe controls
-- Persistent best score via localStorage
-- English/German interface
+- keyboard (arrows/wasd) and touch swipe controls
+- persistent best score via localstorage
+- english/german interface
 
-## Local development
+## local development
 
 ```bash
 git clone https://github.com/ruslanfridenli/peregrine-firefly.git
@@ -40,26 +40,26 @@ cd peregrine-firefly
 npx serve .
 ```
 
-No build step, no dependencies — pure static site.
+no build step, no dependencies — pure static site.
 
 ---
 
-## 🇩🇪 Deutsch
+## 🇩🇪 deutsch
 
-### Peregrine Firefly — Neon Runner
+### peregrine firefly — neon runner
 
-Ein Neon-Snake-Runner auf einem 28×28 Gitter mit 10 Schritten/s und umlaufenden Wänden. Tastatur, Touch und Punktespeicherung inklusive.
+ein neon-snake-runner auf einem 28×28 gitter mit 10 schritten/s und umlaufenden wänden. tastatur, touch und punktespeicherung inklusive.
 
-### Funktionen
+### funktionen
 
-- 28×28 Gitter-Gameplay
-- Variable Geschwindigkeit und Umlaufmodus
-- 0 Hindernisse für mehr Herausforderung
-- Tastatur (Pfeile/WASD) und Touch-Wischen
-- Punkterekord via localStorage
-- Englische/deutsche Oberfläche
+- 28×28 gitter-gameplay
+- variable geschwindigkeit und umlaufmodus
+- 0 hindernisse für mehr herausforderung
+- tastatur (pfeile/wasd) und touch-wischen
+- punkterekord via localstorage
+- englische/deutsche oberfläche
 
-### Lokale Entwicklung
+### lokale entwicklung
 
 ```bash
 git clone https://github.com/ruslanfridenli/peregrine-firefly.git
@@ -67,18 +67,14 @@ cd peregrine-firefly
 npx serve .
 ```
 
-Reine statische Seite — kein Build-Schritt, keine Abhängigkeiten.
+reine statische seite — kein build-schritt, keine abhängigkeiten.
 
 ---
 
-## ☕ Support / Unterstützen
+## ☕ support / unterstützen
 
-Wenn dir diese Website beim Lernen hilft, würde mir eine Spende sehr viel bedeuten und dabei helfen, sie weiterzuentwickeln. Alternativ kannst du das Projekt mit einem Stern im github repo unterstützen. Vielen Dank!
-
-- Solana: `zQpgZ6nGigww7vYpz3Qqxb1BT44kqS567vFaLTeHagS`
-- Ethereum: `0x9c4fE1B2e9a1A9c22312c8296BB088Ca0e8F1B4e`
-- Bitcoin: `bc1p2jltk9ya9kyzv35d8kxn7mmg9jqkx66cqtgzqwe75zlr4v9jk4hsv468q7`
+- solana: `zQpgZ6nGigww7vYpz3Qqxb1BT44kqS567vFaLTeHagS`
 
 ---
 
-Made with care. Feedback welcome via issues.
+made with care. feedback welcome via issues.
