@@ -24,3 +24,4 @@
 - patch 23 — peregrine firefly — neon runner
 - patch 24 — peregrine firefly — neon runner
 - patch 25 — peregrine firefly — neon runner
+- patch 26 — peregrine firefly — neon runner
